@@ -1,0 +1,10 @@
+numpy
+matplotlib #(version 3.7)
+scipy
+mpl_toolkits
+sklearn
+pandas
+sys
+os
+copy
+math
